@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ODI</title>
+    
+</head>
+<style>
+    h1{
+        text-align: center;
+        color:purple;
+        margin-top: 100px;
+
+    }
+    body{
+        background:linear-gradient(to left,lightblue 10%,orange 70%)
+    }
+    #ol{
+        font-size: larger;
+        font-style: bold;
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        
+    }    
+
+    #search{
+    margin-left: 900px;
+    position: fixed;
+    background: none;
+    border: none;
+    float: right;
+    margin-top: -90px;
+  
+ }
+ .search{
+    border: 3px solid burlywood;
+    border-radius: 15px;
+    font-size: large;
+    width: 250px;
+    
+
+ }
+  #mainlist li{
+        float:left;
+        border-right: 2px solid white;
+
+    }
+   .ul{
+        position: fixed ;
+        top: 0px;
+        width: 100%;
+        list-style-type:none;
+        margin: 0px;
+        padding: 0px;
+        overflow: hidden; 
+        background-color: firebrick;
+        border-radius: 15px;
+
+    }
+   #mainlist li a{ 
+    display: block;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+    color: whitesmoke;   
+}
+ #mainlist li a:hover{
+    background-color: rgb(90, 25, 8);
+
+}
+
+
+#sarch{
+    position: absolute;
+    margin-top: 10px;
+}  
+ #srch{
+    position: absolute;
+    margin-top: 6px;
+    
+ }
+ 
+
+</style>
+<body>
+    
+    <ul id="mainlist" class="ul">
+        <li><img src="home.ico" alt="" id="sarch"><a href="Cricket.html">&nbsp;&nbsp;&nbsp;HOME</a></li>
+        <li><a href="T20.html">T20</a></li>
+        <li><a href="ODI.html">ODI</a></li>
+        <li><a href="#test">TEST</a></li>
+        <li><a href="#leagues">LEAGUES</a></li>
+        <li><img src="about.ico" alt="" id="sarch"><a href="about">&nbsp;&nbsp;&nbsp;ABOUT</a></li>
+    </ul>
+    
+    <div id="search" >
+        <img src="search.ico" alt="" id="srch">
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <input type="text" placeholder="search more about Cricket"class="search">
+    </div>
+    <h1>ODI SUPER TEN TEAMS</h1>
+     <ol id="ol">
+        
+        <li><a href="#afghanistan">AFGHANISTAN</a></li>
+        <li><a href="#srilanka">SRILANKA</a></li>
+        <li><a href="#pakistan">PAKISTAN</a></li>
+        <li><a href="#india">INDIA</a>
+        <li>AUSTRILIA</li>
+        <li>ENGLAND</li>
+        <li>NEWZILAND</li>
+        <li>WESTANDIES</li>
+        <li>IRLAND</li>
+        <li>ZINBABEW</li>
+     </ol>
+
+    <h2 id="afghanistan">THIS TEAM THE SMALEST IN THE AGE THE STRONGEST IN THE GAME
+        <img src="d.jpg" alt="" width="80%">
+    </h2>
+    <h2 id="srilanka">THE UNBREAKABLE TEAM IN ASIA
+        <img src="q.jpg" alt="" width="80%">
+    </h2>
+    <h2 id="pakistan">THE GREATEST IN THE FAST BOWLING
+        <img src="g.jpg" alt="" width="80%">
+    </h2>
+    <h2 id="india">TEAM WITH FANTASTIC BATTING LINE
+        <img src="s.png" alt="" width="80%">
+    </h2>
+    
+</body>
+</html>
